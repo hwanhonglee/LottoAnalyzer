@@ -1,7 +1,15 @@
 육사오 데이터랩 공개 배포 및 고객지원
 
-WINDOWS / ANDROID / iOS SOURCE 9.10.1
-- 번호 생성 맨 위에서 '평균 위치 다시 예측하고 새 번호 생성'을 실행합니다.
+WINDOWS / ANDROID / iOS SOURCE 9.10.2
+- 번호 생성의 '회차별 검증으로 번호 생성' 또는 '회차 비교로 자동 생성'에서 목표 등수를 고릅니다.
+- 기기에 저장한 최신 추첨 결과까지 11가지 방식을 같은 10줄 조건으로 비교합니다.
+- 최근 검증에서 꾸준히 앞선 방식이 확인되지 않으면 동일확률 분산으로 10줄을 생성합니다.
+- 방식별 과거 적중률과 선택 근거를 보여 주고 생성한 번호는 다음 회차용으로 저장합니다.
+- 새 추첨 결과를 받으면 당시 추첨 이전 자료만 사용해 결과를 추가로 검증합니다.
+- 최초 설치에 든 결과는 1250회까지입니다. '최신 데이터 확인'으로 회차를 갱신할 수 있습니다.
+
+WINDOWS / ANDROID / iOS SOURCE 9.10.1 UPDATE
+- 번호 생성에서 '평균 위치 다시 예측하고 새 번호 생성'을 실행합니다.
 - 과거 회차별 1,000회 평균 도달 순번을 학습하고, 직전 자료와 이전 오차만으로 다음 회차의 평균 위치를 예상합니다.
 - 전체 8,145,060개 조합을 채점하여 실제 전수 적격 순서의 예측 구간에서 번호를 선택합니다. 1등 수백만 번째 위치도 지원합니다.
 - 최초 전수 채점에는 수십 초가 걸릴 수 있으며 같은 자료에서는 저장한 점수를 다시 사용합니다.
@@ -80,8 +88,8 @@ MOBILE 9.8.2 UPDATE
 DEVELOPER
 - Name: 이환홍
 - Email: hwanhong57@gmail.com
-- Windows Version: 9.10.1
-- Mobile Version: 9.10.1 (Build 10101)
+- Windows Version: 9.10.2
+- Mobile Version: 9.10.2 (Build 10102)
 
 NEW IN WINDOWS V9.9.0
 - Calculate the exact first-to-third-prize union coverage of each generated batch for up to 100 lines
